@@ -1,0 +1,51 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  padding: 0;
+  background-color: rgb(20, 20, 20);
+  color: white;
+  font-size: 20px;
+}
+
+.table {
+  background-color: rgb(200, 100, 0);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+.table th,
+.table td {
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.pronouns-examples {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.example {
+  margin: 20px;
+  background-color: rgb(50, 50, 50);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.interrogative-pronouns-examples {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.esse-examples {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.adv-examples {
+  margin: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
